@@ -1,0 +1,1 @@
+This wiki is intended to document everything about the project.
