@@ -1,0 +1,1 @@
+In this section we will explain you everything related to the hardware of the car.
