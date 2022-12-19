@@ -1,2 +1,0 @@
-- [Home](#Home)
-- [Hardware](#Hardware)
