@@ -42,6 +42,7 @@ In 2022-2023 the cars have been built by two teams. Team 1 are the students of 2
 | ------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----- | ---------- | ------ |
 | [T2MT4931BBU](https://www.mcmracing.com/nl/home/148159-t2m-t2mt4931bbu-pirate-shooter-brushless-bleu-3410569731791) | The T2M Pirate Shooter Brushless is a 4WD RTR buggy coming with a 2.4 GHz radio system, a brushless motor set and a 2S 3200 mAh LMiPo battery. Blue version.      | piece | € 286,99   | 1      |
 | [DFR0205](https://www.dfrobot.com/product-752.html)                                                                 | This Power Module is a small size 5A 350KHz 25V Buck DC to DC Converter. It can convert any DC voltage between 3.6V-25V to a selectable voltage from 3.3V to 25V. | piece | $ 8,50     | 1      |
+| [PCA9685](https://www.adafruit.com/product/815)                                                                     | Adafruit 16-Channel 12-bit PWM/Servo Driver - I2C interface - PCA9685                                                                                             | piece | $ 14,95    | 1      |
 
 #### NVIDIA Jetson Nano-based car
 
@@ -49,6 +50,7 @@ In 2022-2023 the cars have been built by two teams. Team 1 are the students of 2
 | ------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----- | ---------- | ------ |
 | [T2MT4931BBU](https://www.mcmracing.com/nl/home/148159-t2m-t2mt4931bbu-pirate-shooter-brushless-bleu-3410569731791) | The T2M Pirate Shooter Brushless is a 4WD RTR buggy coming with a 2.4 GHz radio system, a brushless motor set and a 2S 3200 mAh LMiPo battery. Blue version.      | piece | € 286,99   | 1      |
 | [DFR0205](https://www.dfrobot.com/product-752.html)                                                                 | This Power Module is a small size 5A 350KHz 25V Buck DC to DC Converter. It can convert any DC voltage between 3.6V-25V to a selectable voltage from 3.3V to 25V. | piece | $ 8,50     | 1      |
+| [PCA9685](https://www.adafruit.com/product/815)                                                                     | Adafruit 16-Channel 12-bit PWM/Servo Driver - I2C interface - PCA9685                                                                                             | piece | $ 14,95    | 1      |
 
 ## Software
 
