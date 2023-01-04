@@ -38,15 +38,17 @@ In 2022-2023 the cars have been built by two teams. Team 1 are the students of 2
 
 #### Raspberry Pi-based car
 
-| Article code | Article description                                                                                                                                          | Unit  | Price/unit | Amount |
-| ------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------ | ----- | ---------- | ------ |
-| T2MT4931BBU  | The T2M Pirate Shooter Brushless is a 4WD RTR buggy coming with a 2.4 GHz radio system, a brushless motor set and a 2S 3200 mAh LMiPo battery. Blue version. | piece | € 286,99   | 1      |
+| Article code                                                                                                        | Article description                                                                                                                                               | Unit  | Price/unit | Amount |
+| ------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----- | ---------- | ------ |
+| [T2MT4931BBU](https://www.mcmracing.com/nl/home/148159-t2m-t2mt4931bbu-pirate-shooter-brushless-bleu-3410569731791) | The T2M Pirate Shooter Brushless is a 4WD RTR buggy coming with a 2.4 GHz radio system, a brushless motor set and a 2S 3200 mAh LMiPo battery. Blue version.      | piece | € 286,99   | 1      |
+| [DFR0205](https://www.mouser.be/ProductDetail/DFRobot/DFR0205?qs=lqAf%2FiVYw9iV86DO20EDuA%3D%3D)                    | This Power Module is a small size 5A 350KHz 25V Buck DC to DC Converter. It can convert any DC voltage between 3.6V-25V to a selectable voltage from 3.3V to 25V. | piece | € 8,50     | 1      |
 
 #### NVIDIA Jetson Nano-based car
 
-| Article code | Article description                                                                                                                                          | Unit  | Price/unit | Amount |
-| ------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------ | ----- | ---------- | ------ |
-| T2MT4931BBU  | The T2M Pirate Shooter Brushless is a 4WD RTR buggy coming with a 2.4 GHz radio system, a brushless motor set and a 2S 3200 mAh LMiPo battery. Blue version. | piece | € 286,99   | 1      |
+| Article code                                                                                                        | Article description                                                                                                                                               | Unit  | Price/unit | Amount |
+| ------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----- | ---------- | ------ |
+| [T2MT4931BBU](https://www.mcmracing.com/nl/home/148159-t2m-t2mt4931bbu-pirate-shooter-brushless-bleu-3410569731791) | The T2M Pirate Shooter Brushless is a 4WD RTR buggy coming with a 2.4 GHz radio system, a brushless motor set and a 2S 3200 mAh LMiPo battery. Blue version.      | piece | € 286,99   | 1      |
+| [DFR0205](https://www.mouser.be/ProductDetail/DFRobot/DFR0205?qs=lqAf%2FiVYw9iV86DO20EDuA%3D%3D)                    | This Power Module is a small size 5A 350KHz 25V Buck DC to DC Converter. It can convert any DC voltage between 3.6V-25V to a selectable voltage from 3.3V to 25V. | piece | € 8,50     | 1      |
 
 ## Software
 
