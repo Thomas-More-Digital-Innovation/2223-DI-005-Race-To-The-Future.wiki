@@ -1,1 +1,3 @@
-This wiki is intended to document everything about the project.
+# Own Race To The Future Wiki
+
+This wiki contains all of the information about the Thomas More Race To The Future.
