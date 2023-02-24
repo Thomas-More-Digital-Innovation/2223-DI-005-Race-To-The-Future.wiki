@@ -14,6 +14,7 @@ This wiki contains all of the information about the Thomas More Race To The Futu
       - [Raspberry Pi-based car](#raspberry-pi-based-car)
       - [NVIDIA Jetson Nano-based car](#nvidia-jetson-nano-based-car)
   - [Software](#software)
+    - [Making the car go](#making-the-car-go)
   - [Difficulties](#difficulties)
 
 ## Introduction
@@ -57,5 +58,25 @@ In 2022-2023 the cars have been built by two teams. Team 1 are the students of 2
 | [PCA9685](https://www.adafruit.com/product/815)                                                                                                             | Adafruit 16-Channel 12-bit PWM/Servo Driver - I2C interface - PCA9685                                                                                             | piece | $ 14,95    | 1      |
 
 ## Software
+
+### Making the car go
+
+  1. connect the battery
+  1. turn on the motor controller
+  1. press the button on the buck converter "power module"
+  1. setup the car
+    make a hotspot with ssid ```Dino Wireless```  and password ```D1n0W1f1@```. the car will automatically connect to this network. Connect your laptop to the same network and then log in to the jetson nano on the car:
+      - in terminal type  ```ssh jonas@jetson-nano.lan```
+      - password: Dino1234
+    then cd to ```/2223-DI-005-Race-To-The-Future/code/3DI/PirateShooter```
+
+    To run the car without any recording run ```./driver.py```
+    To run the car with recording run ```./recorder_standalone.py```
+
+    
+  
+    recorder_client.py records the data from the car and sends it to the computer running recorder_server.py. This only works on linux.
+
+  1. start the playstation controller
 
 ## Difficulties
